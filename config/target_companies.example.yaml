@@ -1,0 +1,7 @@
+companies:
+  - name: Example AI Platform
+    career_urls:
+      - https://example.com/careers
+  - name: Example ATS
+    career_urls:
+      - https://boards.greenhouse.io/example

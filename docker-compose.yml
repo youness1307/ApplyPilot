@@ -1,0 +1,25 @@
+services:
+  job-agent:
+    build: .
+    container_name: applypilot-job-agent
+    restart: unless-stopped
+    env_file:
+      - .env
+    environment:
+      TZ: Asia/Dubai
+      APPLYPILOT_DIR: /data
+    volumes:
+      - /volume1/docker/job-agent/config:/data/config
+      - /volume1/docker/job-agent/private:/data/private
+      - /volume1/docker/job-agent/master-cvs:/data/master-cvs
+      - /volume1/docker/job-agent/generated:/data/generated
+      - /volume1/docker/job-agent/database:/data/database
+      - /volume1/docker/job-agent/logs:/data/logs
+      - /volume1/docker/job-agent/backups:/data/backups
+    ports:
+      - "${APPLYPILOT_PORT:-8080}:8080"
+    healthcheck:
+      test: ["CMD", "applypilot", "status"]
+      interval: 1m
+      timeout: 10s
+      retries: 3

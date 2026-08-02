@@ -1,0 +1,33 @@
+facts:
+  - id: fact-product-001
+    employer: ExampleCo
+    approved_job_title: Senior Product Manager
+    dates: "2022-2025"
+    location: Dubai, UAE
+    fact: Led roadmap prioritization for a B2B analytics product serving enterprise customers
+    metric: "20% adoption increase"
+    scope: Enterprise SaaS product
+    technologies: [SQL, APIs, analytics]
+    domains: [SaaS, data, AI]
+    career_tracks: [Product Manager, Product Operations]
+    keywords: [roadmap, stakeholder, analytics, enterprise]
+    evidence_status: confirmed
+    allowed_rephrasing_level: moderate
+    source_resume: anonymized-master-cv.html
+    notes: Example only. Do not put private facts in Git.
+  - id: fact-solutions-001
+    employer: ExampleCo
+    approved_job_title: Solutions Engineer
+    dates: "2020-2022"
+    location: Paris, France
+    fact: Supported API integration discovery and implementation planning for strategic customers
+    metric: ""
+    scope: Customer-facing technical consulting
+    technologies: [APIs, SQL, cloud]
+    domains: [MarTech, data]
+    career_tracks: [Solutions Engineer]
+    keywords: [implementation, discovery, integration, customer]
+    evidence_status: supported_rephrase
+    allowed_rephrasing_level: light
+    source_resume: anonymized-master-cv.html
+    notes: Example only.

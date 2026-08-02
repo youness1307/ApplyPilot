@@ -1,0 +1,17 @@
+facts:
+  - id: string-required-unique
+    employer: exact employer name
+    approved_job_title: exact approved title
+    dates: exact dates
+    location: exact location
+    fact: verified factual statement or achievement
+    metric: optional exact metric
+    scope: optional scope
+    technologies: []
+    domains: []
+    career_tracks: []
+    keywords: []
+    evidence_status: confirmed | supported_rephrase | unverified | prohibited
+    allowed_rephrasing_level: none | light | moderate
+    source_resume: source document name
+    notes: optional private notes
