@@ -1,0 +1,56 @@
+timezone: Asia/Dubai
+schedule: "07:30"
+score_threshold: 75
+digest_threshold: 65
+daily_limit: 40
+daily_digest_limit: 12
+
+search_queries:
+  - query: "Senior Product Manager AI"
+    location: "Dubai, United Arab Emirates"
+  - query: "Solutions Engineer MarTech"
+    location: "Dubai, United Arab Emirates"
+  - query: "Technical Product Manager"
+    location: "France"
+  - query: "Implementation Consultant AI"
+    location: "Remote Europe"
+
+sources:
+  email_alerts:
+    enabled: true
+  target_companies:
+    enabled: true
+  jobspy:
+    enabled: false
+    sites: ["indeed", "linkedin", "google"]
+    results_per_site: 10
+    hours_old: 168
+
+hard_filters:
+  allowed_countries:
+    - United Arab Emirates
+    - France
+    - Switzerland
+    - Remote
+  allow_onsite_outside_targets: false
+  target_titles:
+    - product manager
+    - technical product
+    - ai product
+    - product owner
+    - product operations
+    - solutions engineer
+    - solutions consultant
+    - implementation consultant
+    - deployment strategist
+    - customer engineer
+  excluded_titles:
+    - intern
+    - junior
+    - graduate
+  excluded_functions:
+    - door-to-door sales
+    - call center
+  excluded_industries: []
+  mandatory_languages: []
+  max_age_days: 21
